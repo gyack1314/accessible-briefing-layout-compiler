@@ -1,0 +1,53 @@
+{
+  "tactile": {
+    "width": 24,
+    "height": 6
+  },
+  "compact": {
+    "width": 20,
+    "height": 4
+  },
+  "speech": {
+    "max_intro_words": 60
+  },
+  "pinned": {
+    "plots::baseline": "R13",
+    "plots::contour": "R18"
+  },
+  "values": {
+    "baseline": [
+      [
+        1.3,
+        2.1
+      ],
+      [
+        3.8,
+        4.1
+      ]
+    ],
+    "late": [
+      [
+        1.8,
+        2.4
+      ],
+      [
+        4.2,
+        4.6
+      ]
+    ]
+  },
+  "reading_requests": [
+    [
+      "tactile",
+      "R18"
+    ],
+    [
+      "speech",
+      "R18"
+    ],
+    [
+      "compact",
+      "R13"
+    ]
+  ]
+}

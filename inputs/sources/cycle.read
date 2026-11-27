@@ -1,0 +1,5 @@
+doc cycle
+object a paragraph ref b
+object b paragraph ref a
+object inaccessible diagram only tactile
+section instruction { ref inaccessible }

@@ -1,0 +1,17 @@
+doc brief
+import plots as p
+unit concentration = mg/L
+section opening {
+  say "先报对照，再报变化"
+  ref p::baseline
+}
+compare pair {
+  column "上午" ref p::baseline
+  column "下午" ref p::late
+  keep_pair
+}
+section caution {
+  ref p::contour alt p::contour_spoken for speech
+  ref p::note
+}
+order opening before pair before caution

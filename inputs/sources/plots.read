@@ -1,0 +1,7 @@
+doc plots
+object baseline table units concentration cell_width 16 row_height 2
+object late table units concentration cell_width 18 row_height 2
+object contour diagram only tactile cell_width 19 row_height 3
+object contour_spoken paragraph only speech
+object note paragraph row_height 2 ref baseline
+legend contour note keep_page
